@@ -11,11 +11,6 @@ tsconfig*.json
 /dagger.toml
 /dagger.lock
 /change/
-*.test.*
-__snapshots__/
-/*.config.*
-/*.json5
-/*.yaml
 /AGENTS.md
 /fixtures/
 /dist/
