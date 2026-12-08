@@ -35,22 +35,7 @@ const project = new Project({
     config: {
       // The package is the repository root, so these would otherwise demand a
       // release for changes that never reach the tarball.
-      ignorePatterns: [
-        '.projenrc.ts',
-        'AGENTS.md',
-        'CODEOWNERS',
-        'beachball.config.cjs',
-        'dagger.lock',
-        'dagger.toml',
-        'eslint.config.js',
-        'fixtures/**',
-        'lint-staged.config.js',
-        'pnpm-lock.yaml',
-        'pnpm-workspace.yaml',
-        'prettier.config.js',
-        'renovate.json5',
-        'tsconfig.json',
-      ],
+      ignorePatterns: ['AGENTS.md', 'fixtures/**'],
     },
   },
   claude: {
@@ -89,16 +74,7 @@ const project = new Project({
   lintSynthesized: {},
   npmIgnore: {
     ignorePatterns: [
-      '*.test.*',
-      '__snapshots__/',
-      '/*.config.*',
-      '/*.json5',
-      '/*.yaml',
       '/AGENTS.md',
-      '/CODEOWNERS',
-      '/change/',
-      '/dagger.lock',
-      '/dagger.toml',
       '/fixtures/',
       // Nothing here is built; `tsc --build` only leaves its build info behind.
       '/dist/',
